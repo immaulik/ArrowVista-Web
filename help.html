@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help – ArrowVista</title>
+<meta name="description" content="Answers about playing ArrowVista, hints, ads, reminders and progress.">
+<meta name="theme-color" content="#f1ecff">
+<meta property="og:title" content="Help – ArrowVista">
+<meta property="og:description" content="Answers about playing ArrowVista, hints, ads, reminders and progress.">
+<meta property="og:image" content="https://immaulik.github.io/ArrowVista-Web/assets/share.png">
+<meta property="og:url" content="https://immaulik.github.io/ArrowVista-Web/help.html">
+<link rel="canonical" href="https://immaulik.github.io/ArrowVista-Web/help.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+// The app shows its own title and back button, so it opens pages with ?app=1.
+if (new URLSearchParams(location.search).has('app')) {
+  document.documentElement.className = 'in-app';
+  addEventListener('DOMContentLoaded', () => {
+    for (const link of document.querySelectorAll('a[href$=".html"]')) link.search = '?app=1';
+  });
+}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="40" height="40">ArrowVista</a><nav aria-label="Pages"><a href="help.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<main>
+<article class="text"><h1>Help</h1><details><summary>How do I play?</summary><p>Tap an arrow to slide it off the board. It moves only the way it points, so the path in front of it has to be clear. Clear every arrow to finish the level.</p></details><details><summary>How can I check a path first?</summary><p>Press and hold an arrow. Its path lights up, and letting go costs nothing. Slide your finger away to cancel a tap.</p></details><details><summary>How do I lose a heart?</summary><p>You lose a heart when you tap an arrow that is blocked. When all hearts are gone, restart the level for free, or watch an ad for one more heart. That works once per level.</p></details><details><summary>How do I get more hints?</summary><p>You get one when you come back on a new day and one for the daily puzzle. With no hints left, you can also watch an ad. A hint shows an arrow that can leave now.</p></details><details><summary>How do I play an old level again?</summary><p>Open the album, choose a scene and tap a level number. Your progress stays the same.</p></details><details><summary>Can I play offline?</summary><p>Yes. Levels, scenes and the daily puzzle work without internet. Ads and these help pages need a connection.</p></details><details><summary>Why do I see ads?</summary><p>Ads pay for the game, so that it can be free. The first five levels have no banners and no ads between them.</p></details><details><summary>An ad did not give me my hint or heart</summary><p>The prize comes only when the ad has played to the end. If it still did not arrive, write to us with the date and your phone model.</p></details><details><summary>The daily reminder does not come</summary><p>Turn it on in Settings and allow notifications for ArrowVista in your phone’s settings. It comes only when today’s puzzle is still open. Battery saving can delay it.</p></details><details><summary>How do I change the language?</summary><p>Open Settings, then Language. The game has 10 languages. These pages are in English.</p></details><details><summary>I changed phones. Where is my progress?</summary><p>Progress is saved on the phone, not in an account. It moves to a new phone only if Android’s own backup restores it.</p></details><details><summary>How do I delete my data?</summary><p>Uninstall the game, or clear its data in your phone’s settings. This also deletes your progress. The <a href="privacy.html">privacy policy</a> explains the rest.</p></details><h2>Write to us</h2><p>No answer here? Send an email to <a href="mailto:organjcfantasy@gmail.com?subject=ArrowVista">organjcfantasy@gmail.com</a>. Your phone model and the app version (at the bottom of Settings) help us a lot.</p></article>
+</main>
+<footer><div class="wrap"><span>ArrowVista</span><a href="help.html">Help</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:organjcfantasy@gmail.com">Contact</a></div></footer>
+</body>
+</html>

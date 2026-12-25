@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found – ArrowVista</title>
+<meta name="description" content="This page does not exist.">
+<meta name="theme-color" content="#f1ecff">
+<meta property="og:title" content="Page not found – ArrowVista">
+<meta property="og:description" content="This page does not exist.">
+<meta property="og:image" content="https://immaulik.github.io/ArrowVista-Web/assets/share.png">
+<meta property="og:url" content="https://immaulik.github.io/ArrowVista-Web/404.html">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/ArrowVista-Web/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/ArrowVista-Web/assets/style.css">
+<script>
+// The app shows its own title and back button, so it opens pages with ?app=1.
+if (new URLSearchParams(location.search).has('app')) {
+  document.documentElement.className = 'in-app';
+  addEventListener('DOMContentLoaded', () => {
+    for (const link of document.querySelectorAll('a[href$=".html"]')) link.search = '?app=1';
+  });
+}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/ArrowVista-Web/index.html"><img src="/ArrowVista-Web/assets/icon.svg" alt="" width="40" height="40">ArrowVista</a><nav aria-label="Pages"><a href="/ArrowVista-Web/help.html">Help</a><a href="/ArrowVista-Web/privacy.html">Privacy</a><a href="/ArrowVista-Web/terms.html">Terms</a></nav></div></header>
+<main>
+<article class="text"><h1>This path is blocked</h1><p>There is no page here. <a href="/ArrowVista-Web/index.html">Go to the start page</a> or <a href="/ArrowVista-Web/help.html">read the help</a>.</p></article>
+</main>
+<footer><div class="wrap"><span>ArrowVista</span><a href="/ArrowVista-Web/help.html">Help</a><a href="/ArrowVista-Web/privacy.html">Privacy policy</a><a href="/ArrowVista-Web/terms.html">Terms of use</a><a href="mailto:organjcfantasy@gmail.com">Contact</a></div></footer>
+</body>
+</html>
