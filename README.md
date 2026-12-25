@@ -15,7 +15,6 @@ There is no build step: edit the HTML and push to `main`. The app adds
 `?app=1` to an address, which hides the header and footer.
 
 Change the date in the privacy policy or the terms whenever their text changes.
-When the game is on Google Play, replace "Coming soon" in `index.html` with a link.
 
 `app-ads.txt` has to be at the top of the domain, so it is in the
 `immaulik.github.io` repository.

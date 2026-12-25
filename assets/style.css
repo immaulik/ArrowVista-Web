@@ -21,6 +21,7 @@ nav a:hover,nav a[aria-current]{color:var(--purple);text-decoration:underline;te
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:540px}
 .hero p{font-size:1.2rem;max-width:32ch}
 .button{display:inline-block;background:var(--yellow);color:#3a2600;font-weight:800;font-size:1.15rem;padding:.75rem 1.4rem;border-radius:20px;box-shadow:0 6px 0 var(--yellow-edge);text-decoration:none}
+.button:active{transform:translateY(4px);box-shadow:0 2px 0 var(--yellow-edge)}
 .phone{border:9px solid #1b0e3d;border-radius:40px;overflow:hidden;background:#1b0e3d;width:min(290px,76vw)}
 .phone img{border-radius:30px}
 .hero .phone{margin:48px auto -130px}
